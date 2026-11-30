@@ -100,3 +100,10 @@ unique_numbers = {1, 2, 3, 4, 5}
 # random number
 import random 
 print(random.randrange(1,99))
+
+# Any string is True, except empty strings.
+print(bool("Hello"))
+# Any number is True, except 0
+# (), [], {}, "", the number 0, and the value None --> return False 
+print(bool(0))
+
