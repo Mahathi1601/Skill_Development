@@ -9,5 +9,35 @@
         ],
         "total": 271,
         "percentage": 90.33333333333333
+    },
+    {
+        "name": "Aishh",
+        "roll": "6654",
+        "marks": [
+            95,
+            88,
+            93,
+            85,
+            90
+        ],
+        "total": 451,
+        "percentage": 90.2,
+        "grade": "A",
+        "result": "PASS"
+    },
+    {
+        "name": "Mahathi",
+        "roll": "5554",
+        "marks": [
+            95,
+            88,
+            30,
+            85,
+            90
+        ],
+        "total": 388,
+        "percentage": 77.6,
+        "grade": "C",
+        "result": "FAIL"
     }
 ]
