@@ -76,36 +76,5 @@
 # DELETE --> https://jsonplaceholder.typicode.com/posts/1
 
 
-# API Request in VS Code
 
-# Step 1 : install the library
-# python -m pip install requests
-
-# Step 2: Make your first GET request
-
-# API Request
-import requests
-url = "https://jsonplaceholder.typicode.com/users"
-try:
-    response = requests.get(url, timeout=10)
-    print("Status Code:", response.status_code)
-    print("Response:")
-    print(response.text)
-except requests.exceptions.Timeout:
-    print("Request timed out!")
-except requests.exceptions.RequestException as e:
-    print("Error:", e)
-
-# Step 3 : First POST Request
-# POST Request
-import requests
-url = "https://jsonplaceholder.typicode.com/posts"
-student = {
-    "title": "Python Learning",
-    "body": "Learning API integration",
-    "userId": 1
-}
-response = requests.post(url, json=student)
-print("Status:", response.status_code)
-print(response.json())
 
