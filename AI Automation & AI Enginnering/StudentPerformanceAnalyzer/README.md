@@ -1,3 +1,5 @@
+WEEK 1:
+
 Student Performance Analyzer
 
 Build a command-line Python application to manage student marks.
