@@ -40,3 +40,10 @@
 # a user gives it an instruction called a prompt
 # the model generates an output based on what it has learned
 
+# Traditional AI mainly focuses on recognizing, predicting or classifying information, whereas Generative AI focuses on creating new content.
+
+
+# Sources:
+# https://microsoft.github.io/AI-For-Beginners/?utm_source=chatgpt.com#/lessons/1-Intro/README
+# https://microsoft.github.io/generative-ai-for-beginners/?utm_source=chatgpt.com#/01-introduction-to-genai/README?wt.mc_id=academic-105485-koreyst
+# https://docs.cloud.google.com/gemini/platform/models/beginners-guide?utm_source=chatgpt.com
