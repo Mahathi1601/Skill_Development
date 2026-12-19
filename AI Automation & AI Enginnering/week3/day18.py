@@ -57,9 +57,23 @@
 # Constraint prompting --> set rules and limitations
 # Structured prompting --> specify the output format
 # iterative prompting --> improve the prompt based on the response
-# chain-of-thought prompting --> ask for a clear explanation or solution steps
-# Least-to-Most prompting --> brake a large problem into smaller problems and solve them in order
-# 
+# chain-of-thought prompting --> ask for a clear explanation or solution steps -- encourages step by step problem solving
+# Least-to-Most prompting --> brake a large problem into smaller problems and solve them in order 
+# Self-Refine Prompting --> ask the AI to review its own output and improve it
+# Generated Knowledge Prompting --> Provide additional information or domain-specific knowledge before asking the AI to perform a task.
+# Maieutic Prompting --> Ask follow-up questions to examine different parts of an answer and identify inconsistencies.
+# Prompt Chaining --> Divide a complex task into multiple prompts. The output of one prompt becomes the input of the next.
+# Prompt Aggregation --> Run multiple prompts on different parts of a task, then combine their results.
 
 # You can control the format of an AI response by clearly specifying the output format in your prompt.
 # like length, format, structure , language, style
+
+# Advanced Prompt engineering best practices
+# separate instructions and context
+# provide an escape condition
+# use consistent formatting
+# control output length
+# validate responses
+# experiment with prompt order
+# use external tools
+# use domain specific context
