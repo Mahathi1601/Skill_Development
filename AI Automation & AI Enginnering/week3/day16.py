@@ -93,3 +93,5 @@
 # Available through ChatGPT and OpenAI APIs
 # Supports text and other modalities depending on
 
+# Multimodal model
+# AI model that can process more than one type of info
