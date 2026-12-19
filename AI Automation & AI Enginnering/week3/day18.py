@@ -58,7 +58,8 @@
 # Structured prompting --> specify the output format
 # iterative prompting --> improve the prompt based on the response
 # chain-of-thought prompting --> ask for a clear explanation or solution steps
-
+# Least-to-Most prompting --> brake a large problem into smaller problems and solve them in order
+# 
 
 # You can control the format of an AI response by clearly specifying the output format in your prompt.
 # like length, format, structure , language, style
