@@ -13,18 +13,18 @@
 # Endpoint --> API address that receives a request
 
 # Install the required libraries
-python -m pip install -U google-genai python-dotenv
+# python -m pip install -U google-genai python-dotenv
 # google-genai --> communicates with Gemini
 # python-dotenv  --> reads environmental variables from .env
 # os --> accesses environment variables
 
 # Store api key in  .env
-GEMINI_API_KEY=your_actual_api_key_here
+# GEMINI_API_KEY=your_actual_api_key_here
 
 # inside .gitigore:
-.env
-__pycache__/
-.venv/
+# .env
+# __pycache__/
+# .venv/
 
 
 # Gemini API program
