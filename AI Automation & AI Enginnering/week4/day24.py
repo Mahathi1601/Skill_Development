@@ -1,0 +1,4 @@
+# WEEK 4 : LLM APPLICATION DEVELOPMENT
+
+# DAY 24 - Structured Output and JSON
+
